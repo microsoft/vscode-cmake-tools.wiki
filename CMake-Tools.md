@@ -1,13 +1,3 @@
 ## This is the wiki for CMake Tools. You may notice... it's pretty empty.
 
-If you're feeling up to it, please help by adding and editing pages on the features available in this plugin.
-
-### The following topics still need documenting:
-
-- Getting Started
-- Selecting a Build Environment
-- Configuring a Project
-- Building Projects
-- Debugging Projects
-- Troubleshooting
-- Tips and Tricks
+All the important documentation is already present in [a more readable, searchable, hyperlinked format here](https://vector-of-bool.github.io/docs/vscode-cmake-tools/index.html). If you would like to make changes to the documentation, feel free to open a pull request against the `docs/` directory.
