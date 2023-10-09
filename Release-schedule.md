@@ -2,7 +2,9 @@ Starting in November 2023, CMake Tools will predictably release every 3 months. 
 
 In addition to official releases, builds of the `main` branch are published nightly to the pre-release channel if there are updates to the source code.
 
-To ensure there is enough time to translate all new strings in a release, strings that appear in the UI cannot be changed during the two-week period before a release. PRs opened during this two-week period that that change or add UI strings will be blocked until after the release has shipped.
+To ensure there is enough time to translate all new strings in a release, strings that appear in the UI cannot be changed during the two-week period before a release. PRs opened during this two-week period that that change or add UI strings will be blocked until after the release has shipped. 
+
+# Schedule
 
 | Version | Release date | String freeze date |
 |---------|--------------|--------------------|
