@@ -5,7 +5,7 @@ The goal of this page is to create clarity with the open-source community about 
 # SLA for triaging of a newly created issue
 
 * 7 business days
-* Weekends do not count. Responses are not expected on the weekends or during holidays.
+* Weekends are not included. Responses are not expected on the weekends or during holidays.
 
 # Result state of issues after a triage pass
 
