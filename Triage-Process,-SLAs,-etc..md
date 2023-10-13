@@ -7,7 +7,7 @@ The goal of this page is to create clarity with the open-source community about 
 * 7 business days
 * Weekends are not included. Responses are not expected on the weekends or during holidays.
 
-# Result state of issues after a triage pass
+# State of issues after a triage pass
 
 * The `triage` label will be removed. A descriptor label such as "bug", "enhancement", and/or a state label will be added.
 * The issue will have at least one label attached along with a Microsoft response.
