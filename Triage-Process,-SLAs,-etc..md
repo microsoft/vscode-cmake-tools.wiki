@@ -1,4 +1,4 @@
-_These processes and SLAs are subject to change at the maintainers discretion._
+_These processes and SLAs are subject to change at the maintainer's discretion. _
 
 The goal of this page is to create clarity with the open-source community about what SLA's we are committing to and what triage process we are aiming to follow. 
 
