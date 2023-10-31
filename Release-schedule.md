@@ -7,7 +7,7 @@ To ensure there is enough time to translate all new strings in a release, string
 # Schedule
 
 | Version | Release date | Release candidate build date | String freeze date |
-|---------|--------------|--------------------|
+|---------|--------------|------------------------------|--------------------|
 | [1.16](https://github.com/microsoft/vscode-cmake-tools/milestone/45) | 2023-11-14 | 2023-11-13 | 2023-10-31 |
 | [1.17](https://github.com/microsoft/vscode-cmake-tools/milestone/46) | 2024-02-13 | 2024-02-12 | 2024-01-30 |
 | [1.18](https://github.com/microsoft/vscode-cmake-tools/milestone/47) | 2024-05-14 | 2024-05-13 | 2024-04-30 |
