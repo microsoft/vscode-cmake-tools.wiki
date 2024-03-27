@@ -2,6 +2,8 @@ _These processes and SLAs are subject to change at the maintainer's discretion._
 
 The goal of this page is to create clarity with the open-source community about what SLA's we are committing to and what triage process we are aiming to follow. 
 
+NOTE: We are starting to use the GitHub Project View to track progress of bugs that we are actively working on. Labels are still going to be used for triaging and labels to help the community track it, but for the internal development standpoint, we will prioritize the Project View. 
+
 # SLA for triaging of a newly created issue
 
 * 4 business days
