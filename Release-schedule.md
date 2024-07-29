@@ -12,3 +12,4 @@ To ensure there is enough time to translate all new strings in a release, string
 | [1.17](https://github.com/microsoft/vscode-cmake-tools/milestone/46) | 2024-02-13 | 2024-02-12 | 2024-01-30 |
 | [1.18](https://github.com/microsoft/vscode-cmake-tools/milestone/47) | 2024-05-14 [Update] Pushing for testing, release delayed | 2024-05-13 | 2024-04-30 |
 | [1.19](https://github.com/microsoft/vscode-cmake-tools/milestone/48) | 2024-08-13 | 2024-08-06 | 2024-07-30 |
+| [1.20]() | 2024-11-14 | 2024-11-13 | 2024-10-31 |
