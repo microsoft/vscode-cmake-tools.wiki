@@ -13,5 +13,4 @@ To ensure there is enough time to translate all new strings in a release, string
 | [1.18](https://github.com/microsoft/vscode-cmake-tools/milestone/47) | 2024-05-14 [Update] Pushing for testing, release delayed | 2024-05-13 | 2024-04-30 |
 | [1.19](https://github.com/microsoft/vscode-cmake-tools/milestone/48) | 2024-08-13 | 2024-08-06 | 2024-07-30 |
 | [1.20](https://github.com/microsoft/vscode-cmake-tools/milestone/49) | ~~2024-11-14~~ 2025-01-15 | ~~2024-11-13~~ 2025-01-14 | ~~2024-10-31~~ 2025-01-02 |
-TODO: Update 1.21
-| [1.21](https://github.com/microsoft/vscode-cmake-tools/milestone/50) | 2025-02-13 | 2025-02-12 | 2025-01-30 |
+| [1.21](https://github.com/microsoft/vscode-cmake-tools/milestone/50) | ~~2025-02-13~~ 2025-04-15 | ~~2025-02-12~~ 2025-04-13 | ~~2025-01-30~~ 2025-04-02 |
