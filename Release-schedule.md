@@ -9,4 +9,4 @@ In addition to these official releases, nightly builds of the main branch will b
 | [1.19](https://github.com/microsoft/vscode-cmake-tools/milestone/48) | 2024-08-13 | 2024-08-06 | 2024-07-30 |
 | [1.20](https://github.com/microsoft/vscode-cmake-tools/milestone/49) | 2025-02-19 | 2025-02-14 | 2025-02-03 |
 | [1.21](https://github.com/microsoft/vscode-cmake-tools/milestone/50) | ~~2025-02-13~~ 2025-06-30 | ~~2025-02-12~~ 2025-06-25 | ~~2025-01-30~~ 2025-06-13 |
-| 1.22 | 2025-10-30 | 2025-10-25 | 2025-10-13 |
+| 1.22 | 2025-1-15 | 2025-1-10 | 2025-1-5 |
